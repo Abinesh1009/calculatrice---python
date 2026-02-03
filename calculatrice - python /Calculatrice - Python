@@ -1,0 +1,3 @@
+a = int(input(" Entrer votre premier nombre : "))
+b = int(input(" Entrer votre deuxième nombre : ")) 
+print(f" Le résultat de l'addition de {a} et de {b} est égale à {a+b}")
